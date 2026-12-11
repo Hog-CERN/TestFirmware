@@ -8,7 +8,7 @@ on:
 
 jobs:
   hog-workflow:
-    uses: hog-CERN/Hog/.github/workflows/Hog-main.yml@d6935b9a41acd95ecab321e3ff5743899ae1b83a
+    uses: hog-CERN/Hog/.github/workflows/Hog-main.yml@6060667af864e57a55135db73dc74881fe0ee679
     secrets:
       HOG_PUSH_TOKEN: ${{ secrets.HOG_PUSH_TOKEN }}
       HOG_EMAIL: ${{ secrets.HOG_EMAIL}}
